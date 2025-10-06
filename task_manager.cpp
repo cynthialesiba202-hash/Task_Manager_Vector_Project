@@ -37,7 +37,7 @@ int main()
             cout<<"Enter a task: ";
             cin>>taskName;
 
-            bool found= true;
+            bool found= false;
             for (int i=0; i<Tasks.size(); i++)
             {
                 if(Tasks[i]==taskName)
@@ -64,8 +64,9 @@ int main()
         }
     }
     while (choice !=4);
-    {
+    
         cout<<" Thanks for using Task Manager ! \n";
         return 0;
-    }
+    
 }
+
